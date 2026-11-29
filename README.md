@@ -2,7 +2,7 @@
 
 Multi-page portfolio in the restored black-and-red design.
 
-Cloudflare Worker target: https://cybersecurity-portfolio.sakib-hasan-x0x.workers.dev
+Cloudflare Worker target: https://sakibinfosec.com
 
 - Static HTML, CSS and JavaScript; no build step.
 - Pages: Home, Experience, Projects, Research, Certifications, Blog, Resume and Contact.

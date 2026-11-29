@@ -13,7 +13,7 @@
   #text(size: 10.2pt, weight: "bold", fill: rgb("374151"))[Infrastructure & Network Operations Engineer | Security Operations / Incident Response Track] \
   #v(3pt)
   Dhaka, Bangladesh  |  +8801760142822  |  #link("mailto:sakibhasan.infosec@gmail.com")[sakibhasan.infosec\@gmail.com] \
-  #link("https://www.linkedin.com/in/sakib-hasan-infosec/")[LinkedIn]  |  #link("https://github.com/shsakib0002")[GitHub]  |  #link("https://sakibinfosec.netlify.app")[Portfolio]
+  #link("https://www.linkedin.com/in/sakib-hasan-infosec/")[LinkedIn]  |  #link("https://github.com/shsakib0002")[GitHub]  |  #link("https://sakibinfosec.com")[Portfolio]
 ]
 #line(length: 100%, stroke: 0.7pt + rgb("9ca3af"))
 
@@ -83,4 +83,4 @@ Bengali: Native  |  English: Advanced
 
 #v(10pt)
 #line(length: 100%, stroke: 0.5pt + rgb("d1d5db"))
-#align(center)[#text(size: 7.5pt, fill: rgb("6b7280"))[References available upon request | Portfolio: sakibinfosec.netlify.app]]
+#align(center)[#text(size: 7.5pt, fill: rgb("6b7280"))[References available upon request | Portfolio: sakibinfosec.com]]

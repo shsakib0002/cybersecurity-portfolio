@@ -3,7 +3,7 @@
 **Infrastructure & Network Operations Engineer | Security Operations / Incident Response Track**
 
 Dhaka, Bangladesh | +8801760142822 | sakibhasan.infosec@gmail.com  
-LinkedIn: https://www.linkedin.com/in/sakib-hasan-infosec/ | GitHub: https://github.com/shsakib0002 | Portfolio: https://sakibinfosec.netlify.app
+LinkedIn: https://www.linkedin.com/in/sakib-hasan-infosec/ | GitHub: https://github.com/shsakib0002 | Portfolio: https://sakibinfosec.com
 
 ## PROFESSIONAL SUMMARY
 
