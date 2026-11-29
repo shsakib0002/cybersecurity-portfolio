@@ -1,0 +1,12 @@
+# Repository and deployment metadata
+.git/
+.github/
+.gitignore
+.assetsignore
+wrangler.jsonc
+netlify.toml
+README.md
+
+# Review artifacts and local captures
+screenshots/
+*.log
